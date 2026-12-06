@@ -615,19 +615,19 @@ SCENES = {
     "shrine": scene_shrine,
 }
 
-# Panel number -> scene key for the 5 Dec 2026 edition.
+# Panel number -> scene key for the 6 Dec 2026 edition.
 PANEL_SCENES = {
-    1: "ballot", 2: "storm", 3: "military", 4: "jets", 5: "smoke",
-    6: "crash", 7: "airliner", 8: "summit", 9: "shrine",
-    10: "parliament", 11: "stadium",
+    1: "smoke", 2: "skyline", 3: "parliament", 4: "ballot", 5: "chart",
+    6: "chart_red", 7: "storm", 8: "summit", 9: "shrine",
+    10: "stadium", 11: "skyline",
 }
 
 # Short caption chip shown on each panel's illustration (big panels only).
 PANEL_CAPTIONS = {
-    1: "1.1M VOTERS", 2: "POWER RATIONED", 3: "FIRST SINCE 1961",
-    4: "3RD NIGHT IN A ROW", 5: "30 HELD", 6: "BTC $43,984",
-    7: "GROUNDED 6 DAYS", 8: "6,750 DELEGATES", 9: "PILGRIMAGE",
-    10: "18:00 CET", 11: "7 SPOTS AT STAKE",
+    1: "5 TANKERS ABLAZE", 2: "4 KILLED, 9 HURT", 3: "MIDNIGHT DEADLINE",
+    4: "BARROW 54.4%", 5: "23 HOURS A DAY", 6: "BTC $43,990",
+    7: "ENHANCED RISK", 8: "6,750 DELEGATES", 9: "TIRUPATI",
+    10: "PHOENIX GO TOP", 11: "HADJAR ON POLE",
 }
 
 

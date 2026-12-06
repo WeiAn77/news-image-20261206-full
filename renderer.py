@@ -135,15 +135,15 @@ def badge(d, x, y, text, fnt):
     return tw + pad * 2
 
 
-SUBHEAD = {1: "Gambia votes in 7-way race", 2: "Ukraine rations power",
-           3: "First US execution since 1961"}
+SUBHEAD = {1: "Tankers ablaze in the Strait", 2: "Gaza strike kills four",
+           3: "Eisenkot's midnight deadline"}
 
 # Short timeline labels (time -> ≤16 chars) so all 7 fit on one line.
 TIMELINE_SHORT = {
-    "01:01": "Bitcoin $43,984", "04:00": "Ukraine cuts on",
-    "08:00": "Gambia votes", "12:30": "Chelsea v Reds",
-    "14:00": "WWC second legs", "17:00": "Gambia polls end",
-    "19:00": "Hasan executed",
+    "00:11": "Tankers ablaze", "03:00": "Barrow 54.4%",
+    "04:00": "Phoenix go top", "06:00": "Tornado warning",
+    "07:00": "Gaza strike", "11:15": "Modi in Madurai",
+    "13:00": "F1 lights out",
 }
 
 
@@ -221,7 +221,7 @@ def render(data):
     n_stories = len(panels) + len(also)
     fields = len({p["topic"] for p in panels})
     right = (f"{n_stories} DATED STORIES · {len(data['regions'])} REGIONS · "
-             f"{fields} FIELDS — ALL FROM SATURDAY 5 DECEMBER 2026")
+             f"{fields} FIELDS — ALL FROM SUNDAY 6 DECEMBER 2026")
     d.text((W - MARGIN, y + 7), right, font=font(SANS_BOLD, 11), fill=INK,
            anchor="rm")
     y += 16
@@ -357,7 +357,7 @@ def render(data):
     aw = W - MARGIN - ax
     ay = sec_top
     d.text((ax, ay + 7),
-           f"ALSO ON SATURDAY 5 DECEMBER — {len(also)} MORE DATED STORIES",
+           f"ALSO ON SUNDAY 6 DECEMBER — {len(also)} MORE DATED STORIES",
            font=font(SANS_BOLD, 12), fill=INK, anchor="lm")
     ay += 20
     col_w = (aw - 12) // 2
